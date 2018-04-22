@@ -1,7 +1,3 @@
-## Type of Housing
-
-TBD
-
 ## Resources
 
 ### Renting Listing Site
@@ -16,7 +12,7 @@ TBD
 - https://www.crimereports.com/
 - https://www.crimemapping.com/
 
-## MISC
+## note
 
 - 不一定所有的 apartment management 都接受 downgrade (e.g. from 2B2B to 1B1B)
 - 在淡季 (!June-Sept) 有可能可以談到 moving bonus
