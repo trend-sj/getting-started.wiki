@@ -30,4 +30,5 @@ Reference: http://www.chineseinla.com/f/page_viewtopic/t_32466.html
 ## resources
 
 - Geico http://www.geico.com/index.php
+- Next [Car Insurance Kenya](https://www.nextinsurance.co.ke/car-insurance)
 - Costco (auto & home) https://www.ameriprise.com/auto-home-insurance/Costco/?PartnerID=COSTCO&RefID=11m-cz&CID=aahcostcoservicesplcmnt
